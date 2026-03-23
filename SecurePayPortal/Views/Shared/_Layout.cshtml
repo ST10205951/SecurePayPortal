@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SecurePayPortal</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                background-color: #0f172a;
+                color: white;
+            }
+
+            .navbar {
+                background-color: #020617;
+            }
+
+            .navbar-brand {
+                color: #39ff14 !important;
+                font-weight: 600;
+                font-size: 22px;
+            }
+
+            .nav-link {
+                color: white !important;
+            }
+
+                .nav-link:hover {
+                    color: #39ff14 !important;
+                }
+
+            .hero {
+                text-align: center;
+                margin-top: 100px;
+            }
+
+                .hero h1 {
+                    font-size: 40px;
+                    font-weight: 600;
+                    color: #39ff14;
+                }
+
+                .hero p {
+                    font-size: 16px;
+                    color: #94a3b8;
+                    margin-top: 10px;
+                }
+
+            .btn-neon {
+                background: #39ff14;
+                border: none;
+                color: black;
+                font-weight: 500;
+                padding: 12px 28px;
+                border-radius: 30px;
+                font-size: 16px;
+                margin-top: 20px;
+            }
+
+                .btn-neon:hover {
+                    background: #2bd80f;
+                }
+
+            .why-choose p, .features p, .how-it-works p, .testimonials p {
+                font-size: 16px;
+                color: #cbd5f5;
+                line-height: 1.6;
+                max-width: 800px;
+                margin: 0 auto 30px auto;
+            }
+
+            .features, .how-it-works, .testimonials, .cta {
+                text-align: center;
+                margin-top: 50px;
+            }
+
+                .features h4, .how-it-works h4 {
+                    color: #39ff14;
+                    margin-bottom: 10px;
+                }
+
+            footer {
+                text-align: center;
+                margin-top: 120px;
+                padding: 20px;
+                color: #94a3b8;
+            }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                    SecurePayPortal
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">   
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Welcome to SecurePayPortal</h1>
+            <p>Your fast and secure global payments solution</p>
+        </div>
+
+        
+        <!-- Features Section -->
+        <div class="features">
+            <h2>Our Features</h2>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <h4>🔒 Secure</h4>
+                    <p>Advanced encryption ensures your financial data is always safe.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>🌍 Global</h4>
+                    <p>Send and receive payments anywhere in the world with ease.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>⚡ Fast</h4>
+                    <p>Transactions are processed quickly so your payments reach on time.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works Section -->
+        <div class="how-it-works">
+            <h2>How It Works</h2>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <h4>1. Create Account</h4>
+                    <p>Sign up quickly and securely to start sending payments.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>2. Add Recipient</h4>
+                    <p>Enter the details of the person or company you want to pay.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>3. Send Payment</h4>
+                    <p>Confirm your transaction and your payment is on its way.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials Section -->
+        <div class="testimonials">
+            <h2>What Our Users Say</h2>
+            <p>"SecurePayPortal made sending international payments so easy and fast!" - Sarah M.</p>
+            <p>"I trust their encryption — my business payments are safe every time." - John D.</p>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta">
+            <a class="btn btn-neon btn-lg" asp-controller="Account" asp-action="Register">Get Started Today</a>
+        </div>
+
+        <main>
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SecurePayPortal</p>
+        <p>Secure Transactions • Encrypted Payments • Trusted Platform</p>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

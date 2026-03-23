@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SecurePayPortal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body { font-family:'Poppins',sans-serif; background:#0f172a; color:white; }
+        .navbar { background-color:#020617; }
+        .navbar-brand { color:#39ff14 !important; font-weight:600; font-size:22px; }
+        .nav-link { color:white !important; }
+        .nav-link:hover { color:#39ff14 !important; }
+        .btn-neon { background:#39ff14; border:none; color:black; font-weight:500; padding:12px 28px; border-radius:30px; font-size:16px; margin-top:20px; }
+        .btn-neon:hover { background:#2bd80f; }
+        footer { text-align:center; margin-top:50px; padding:20px; color:#94a3b8; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index">SecurePayPortal</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                      
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    <footer>
+        <p>© 2026 SecurePayPortal</p>
+        <p>Secure Transactions • Encrypted Payments • Trusted Platform</p>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required:false)
+</body>
+</html>

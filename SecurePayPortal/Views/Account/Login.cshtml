@@ -1,0 +1,42 @@
+﻿@{
+    Layout = "_AuthLayout";
+    ViewData["Title"] = "Login";
+}
+
+<div style="display:flex; justify-content:center; align-items:center; height:70vh;">
+
+    <div style="background:#1e293b; padding:40px; border-radius:10px; width:350px; text-align:center;">
+
+        <h2 style="color:#39ff14;">Login</h2>
+
+        <form method="post">
+
+            <input type="email" name="email" placeholder="Email" required
+                   style="width:100%; padding:10px; margin-top:15px; border-radius:5px; border:none;" />
+
+            <br /><br />
+
+            <input type="password" name="password" placeholder="Password" required
+                   style="width:100%; padding:10px; border-radius:5px; border:none;" />
+
+            <br /><br />
+
+            <button type="submit"
+                    style="background:#39ff14; border:none; padding:10px 25px; border-radius:20px; font-weight:500;">
+                Login
+            </button>
+
+        </form>
+
+        <br />
+
+        <p style="color:red">@ViewBag.Error</p>
+
+        <p style="color:#94a3b8;">
+            Don't have an account?
+            <a asp-controller="Account" asp-action="Register" style="color:#39ff14;">Create one</a>
+        </p>
+
+    </div>
+
+</div>

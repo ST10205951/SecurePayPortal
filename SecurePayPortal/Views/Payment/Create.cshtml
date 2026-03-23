@@ -1,0 +1,55 @@
+﻿@model SecurePayPortal.Models.Payment
+
+@{
+    Layout = "_AuthLayout";
+    ViewData["Title"] = "Create Payment";
+}
+
+<div style="display:flex; justify-content:center; align-items:center; height:75vh;">
+
+    <div style="background:#1e293b; padding:40px; border-radius:10px; width:400px; text-align:center;">
+
+        <h2 style="color:#39ff14;">Create Payment</h2>
+
+        <form asp-action="Create" method="post">
+
+            <div style="margin-top:20px;">
+                <input asp-for="RecipientName" placeholder="Recipient Name"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="RecipientName" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <div>
+                <input asp-for="BankName" placeholder="Bank Name"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="BankName" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <div>
+                <input asp-for="Amount" placeholder="Amount"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="Amount" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <button type="submit"
+                    style="background:#39ff14; border:none; padding:10px 25px; border-radius:20px; font-weight:500;">
+                Submit Payment
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

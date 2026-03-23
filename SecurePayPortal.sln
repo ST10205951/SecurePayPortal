@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurePayPortal", "SecurePayPortal\SecurePayPortal.csproj", "{C3927539-EF2C-40D7-A6A2-AB83B347499A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3927539-EF2C-40D7-A6A2-AB83B347499A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3927539-EF2C-40D7-A6A2-AB83B347499A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3927539-EF2C-40D7-A6A2-AB83B347499A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3927539-EF2C-40D7-A6A2-AB83B347499A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DDD26B07-96FD-49BB-BF64-F048AB0D8039}
+	EndGlobalSection
+EndGlobal

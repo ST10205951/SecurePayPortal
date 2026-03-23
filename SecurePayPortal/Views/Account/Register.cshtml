@@ -1,0 +1,60 @@
+﻿@model SecurePayPortal.Models.User
+
+@{
+    Layout = "_AuthLayout";
+    ViewData["Title"] = "Register";
+}
+
+<div style="display:flex; justify-content:center; align-items:center; height:75vh;">
+
+    <div style="background:#1e293b; padding:40px; border-radius:10px; width:380px; text-align:center;">
+
+        <h2 style="color:#39ff14;">Create Account</h2>
+
+        <form asp-action="Register" method="post">
+
+            <div style="margin-top:20px;">
+                <input asp-for="FullName" placeholder="Full Name"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="FullName" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <div>
+                <input asp-for="Email" placeholder="Email"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="Email" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <div>
+                <input asp-for="PasswordHash" type="password" placeholder="Password"
+                       style="width:100%; padding:10px; border-radius:5px; border:none;" />
+                <span asp-validation-for="PasswordHash" style="color:red;"></span>
+            </div>
+
+            <br />
+
+            <button type="submit"
+                    style="background:#39ff14; border:none; padding:10px 25px; border-radius:20px; font-weight:500;">
+                Register
+            </button>
+
+        </form>
+
+        <br />
+
+        <p style="color:#94a3b8;">
+            Already have an account?
+            <a asp-controller="Account" asp-action="Login" style="color:#39ff14;">Login</a>
+        </p>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

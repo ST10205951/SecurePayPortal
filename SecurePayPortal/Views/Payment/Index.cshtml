@@ -1,0 +1,52 @@
+﻿@model IEnumerable<SecurePayPortal.Models.Payment>
+
+@{
+    Layout = "_AuthLayout";
+    ViewData["Title"] = "Payments";
+}
+
+<div style="text-align:center; margin-top:40px;">
+
+    <h2 style="color:#39ff14;">Payments</h2>
+
+    <br />
+
+    <p>
+        <a asp-action="Create"
+               style="background:#39ff14; color:black; padding:10px 20px; border-radius:20px; text-decoration:none; font-weight:500;">
+            Create New Payment
+        </a>
+    </p>
+
+</div>
+
+<div style="margin-top:30px;">
+
+    <table class="table" style="background:#1e293b; color:white; border-radius:10px; overflow:hidden;">
+
+        <thead style="background:#020617; color:#39ff14;">
+            <tr>
+                <th>Recipient Name</th>
+                <th>Bank Name</th>
+                <th>Amount</th>
+                <th>Date Created</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var payment in Model)
+            {
+                <tr>
+                    <td>@payment.RecipientName</td>
+                    <td>@payment.BankName</td>
+                    <td>R @payment.Amount</td>
+                    <td>@payment.DateCreated.ToString("yyyy-MM-dd")</td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>
